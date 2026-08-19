@@ -1,3 +1,5 @@
+
+
 # Curve_Finance_Slippage_Simulator
 
 Hosted web service [here](https://chrisckwong821-curve-finance-slippage-sim-streamlitintro-neks3g.streamlitapp.com/) kindly created by [Vhjiang](https://github.com/vhjiang)
@@ -93,7 +95,7 @@ python3 Swap.py -s 2 --bonus True
 python3 Deposit.py -p 80
 ```
 
-![Swap Slippage with 80% Pool Balance](https://github.com/chrisckwong821/Curve_Finance_Slippage_Simulator/blob/main/resources/80SD.png?raw=true)
+![Deposit Slippage with 80% Pool Balance](https://github.com/chrisckwong821/Curve_Finance_Slippage_Simulator/blob/main/resources/80SD.png?raw=true)
 
 ### Simulate Deposit on a targeted Slippage(%)
 
